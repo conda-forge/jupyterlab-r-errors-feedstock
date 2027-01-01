@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.0"
+  version: "0.2.0"
 
 package:
   name: jupyterlab-r-errors
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/r-jupyter/jupyterlab-r-errors/releases/download/v${{ version }}/jupyterlab_r_errors-${{ version }}.tar.gz
-  sha256: d21a9560099f2fb9218eda6ba72dd223c5b675346b2f3f236a6fd869b43663c4
+  sha256: bc92b92b5e817e634734f28c24db1397a9964b2c35f8467bf4e12a447d9a6756
 
 build:
   number: 0
